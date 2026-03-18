@@ -16,7 +16,7 @@
 
 ### 🧑‍💻 About Me
 
-I'm a **Senior Software Engineer** and **Founder** with **6+ years** of experience building scalable enterprise solutions. Currently based in **Berlin, Germany** 🇩🇪, I work at **Zalando** engineering high-impact systems while leading **Noaat** as Founder & CTO — a B2B SaaS platform serving 50+ restaurant clients.
+I'm a **Senior Software Engineer** and **Founder** with **6+ years** of experience building scalable enterprise solutions. Currently based in **Berlin, Germany** 🇩🇪, I work at **Zalando** engineering high-impact systems while leading **Noaat** as Founder & CTO — a B2B SaaS platform serving 10+ restaurant clients.
 
 My passion lies at the intersection of **clean architecture**, **cloud-native systems**, and **AI-driven solutions**. I love sharing knowledge, mentoring engineers, and exploring the world — having traveled to **30+ countries** 🌍.
 
@@ -59,7 +59,7 @@ Fun fact: friends call me **سِمـسِم (Semsem)** ⚽☕
 
 | Role | Company | Highlight |
 |------|---------|-----------|
-| **Founder & CTO** | Noaat | Scaled B2B SaaS from 0→1, serving 50+ clients with 99.9% uptime |
+| **Founder & CTO** | Noaat | Scaled B2B SaaS from 0→1, serving 10+ clients with 99.9% uptime |
 | **Senior Software Engineer** | Zalando | Engineered chargeback systems generating €29M annual value |
 | **Senior Backend Engineer** | Cynopsis Solutions | Architected AML/KYC platform processing 100K+ daily transactions |
 | **Java Engineer** | DHL Freight | Automated logistics workflows in Transport Management System |
